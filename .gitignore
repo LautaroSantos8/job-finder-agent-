@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+
+# Variables de entorno
+.env
+.env.*
+!env.example
+
+# ChromaDB (se genera al correr etl.py, no es código fuente)
+backend/chroma/
+chroma/
+*.chroma
+
+# Cursor / editor
+.specstory/
+.cursorindexingignore
+.vscode/
+.idea/
+
+# Archivos internos del curso
+ANYONEAI_README.md
+specialization_plan.md
+
+# Pytest cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
